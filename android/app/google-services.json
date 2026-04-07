@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62649705171",
+    "project_id": "android-remote-61fc9",
+    "storage_bucket": "android-remote-61fc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62649705171:android:32ca8d9dff3135dc722a26",
+        "android_client_info": {
+          "package_name": "com.androidsmart.remote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9Ix8BgQIFcGucHJ6vVxqGwHqCb3Ucv3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
